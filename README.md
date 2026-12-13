@@ -214,8 +214,8 @@ within industries (Alpert & Auyer, 2003).
 assume full employment, and that they do not project business cycles
 ([Handbook of Methods, concepts](https://www.bls.gov/opub/hom/emp/concepts.htm)). Policy documents have nonetheless used
 them as evidence of shortages. Claims of a STEM workforce shortage cited BLS projections, but BLS projections assume a
-labour market in which supply meets demand and so do not predict shortages; projections for computer occupations were
-more than three times too high for 2000–2010 and more than two times too low for 2010–2020 (Hira, 2022). On claims that
+labour market in which supply meets demand and so do not predict shortages; projections for computer and mathematical occupations
+were more than three times too high for 2000–2010 and more than two times too low for 2010–2020 (Hira, 2022). On claims that
 baby-boom retirements will create large labour shortages, see Freeman (2006) above. National occupational projections
 used by local workforce agencies correlated 0.23 with actual growth, with a mean absolute error of 28.2 percentage points,
 in a sample of 647 occupations in 36 states, and the authors recommend checking with state labour-market information
